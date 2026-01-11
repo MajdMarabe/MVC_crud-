@@ -1,0 +1,7 @@
+<h1>All Categories</h1>
+@foreach(var category in Model){
+    <p>Name: @category.Name </p>
+    <a href="/categories/details/@category.Id">details </a>
+    <a href="/categories/delete/@category.Id">delete </a>
+
+}
